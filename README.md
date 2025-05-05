@@ -124,30 +124,96 @@ My development philosophy centers around writing maintainable, well-documented c
 <div align="center">
   <table>
     <tr>
-      <td>
+      <td align="center">
         <h3>Frontend Development</h3>
-        <img src="https://progress-bar.dev/95/?title=JavaScript&width=500&color=A020F0" alt="JavaScript 95%" />
-        <img src="https://progress-bar.dev/90/?title=React.js&width=500&color=A020F0" alt="React.js 90%" />
-        <img src="https://progress-bar.dev/85/?title=Angular&width=500&color=A020F0" alt="Angular 85%" />
-        <img src="https://progress-bar.dev/90/?title=HTML/CSS&width=500&color=A020F0" alt="HTML/CSS 90%" />
+        <table>
+          <tr>
+            <td width="150" align="right"><strong>JavaScript</strong></td>
+            <td width="300" align="left">
+              <img src="https://img.shields.io/badge/95%25-A020F0?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript 95%" />
+            </td>
+          </tr>
+          <tr>
+            <td width="150" align="right"><strong>React.js</strong></td>
+            <td width="300" align="left">
+              <img src="https://img.shields.io/badge/90%25-A020F0?style=for-the-badge&logo=react&logoColor=white" alt="React.js 90%" />
+            </td>
+          </tr>
+          <tr>
+            <td width="150" align="right"><strong>Angular</strong></td>
+            <td width="300" align="left">
+              <img src="https://img.shields.io/badge/85%25-A020F0?style=for-the-badge&logo=angular&logoColor=white" alt="Angular 85%" />
+            </td>
+          </tr>
+          <tr>
+            <td width="150" align="right"><strong>HTML/CSS</strong></td>
+            <td width="300" align="left">
+              <img src="https://img.shields.io/badge/90%25-A020F0?style=for-the-badge&logo=html5&logoColor=white" alt="HTML/CSS 90%" />
+            </td>
+          </tr>
+        </table>
       </td>
     </tr>
     <tr>
-      <td>
+      <td align="center">
         <h3>Backend Development</h3>
-        <img src="https://progress-bar.dev/90/?title=Node.js&width=500&color=A020F0" alt="Node.js 90%" />
-        <img src="https://progress-bar.dev/85/?title=Express.js&width=500&color=A020F0" alt="Express.js 85%" />
-        <img src="https://progress-bar.dev/80/?title=Python&width=500&color=A020F0" alt="Python 80%" />
-        <img src="https://progress-bar.dev/75/?title=PHP&width=500&color=A020F0" alt="PHP 75%" />
+        <table>
+          <tr>
+            <td width="150" align="right"><strong>Node.js</strong></td>
+            <td width="300" align="left">
+              <img src="https://img.shields.io/badge/90%25-A020F0?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js 90%" />
+            </td>
+          </tr>
+          <tr>
+            <td width="150" align="right"><strong>Express.js</strong></td>
+            <td width="300" align="left">
+              <img src="https://img.shields.io/badge/85%25-A020F0?style=for-the-badge&logo=express&logoColor=white" alt="Express.js 85%" />
+            </td>
+          </tr>
+          <tr>
+            <td width="150" align="right"><strong>C#</strong></td>
+            <td width="300" align="left">
+              <img src="https://img.shields.io/badge/90%25-A020F0?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C# 90%" />
+            </td>
+          </tr>
+          <tr>
+            <td width="150" align="right"><strong>ASP.NET</strong></td>
+            <td width="300" align="left">
+              <img src="https://img.shields.io/badge/85%25-A020F0?style=for-the-badge&logo=.net&logoColor=white" alt="ASP.NET 85%" />
+            </td>
+          </tr>
+        </table>
       </td>
     </tr>
     <tr>
-      <td>
+      <td align="center">
         <h3>Database & Cloud</h3>
-        <img src="https://progress-bar.dev/90/?title=MongoDB&width=500&color=A020F0" alt="MongoDB 90%" />
-        <img src="https://progress-bar.dev/85/?title=MySQL&width=500&color=A020F0" alt="MySQL 85%" />
-        <img src="https://progress-bar.dev/80/?title=AWS&width=500&color=A020F0" alt="AWS 80%" />
-        <img src="https://progress-bar.dev/75/?title=Docker&width=500&color=A020F0" alt="Docker 75%" />
+        <table>
+          <tr>
+            <td width="150" align="right"><strong>MongoDB</strong></td>
+            <td width="300" align="left">
+              <img src="https://img.shields.io/badge/90%25-A020F0?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB 90%" />
+            </td>
+          </tr>
+          <tr>
+            <td width="150" align="right"><strong>MySQL</strong></td>
+            <td width="300" align="left">
+              <img src="https://img.shields.io/badge/85%25-A020F0?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL 85%" />
+            </td>
+          </tr>
+          <tr>
+            <td width="150" align="right"><strong>SQL Server</strong></td>
+            <td width="300" align="left">
+              <img src="https://img.shields.io/badge/80%25-A020F0?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" alt="SQL Server 80%" />
+            </td>
+          </tr>
+          <tr>
+            <td width="150" align="right"><strong>Git</strong></td>
+            <td width="300" align="left">
+              <img src="https://img.shields.io/badge/90%25-A020F0?style=for-the-badge&logo=git&logoColor=white" alt="Git 90%" />
+            </td>
+          </tr>
+        </table>
       </td>
     </tr>
   </table>
