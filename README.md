@@ -1,625 +1,360 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,100:FF69B4&height=200&section=header&text=Abdul%20Ahad&fontSize=75&fontAlignY=35&desc=Full%20Stack%20Developer%20|%20Problem%20Solver%20|%20Tech%20Enthusiast&descAlignY=55&animation=twinkling&fontColor=FFFFFF" width="100%" />
-</div>
-
-<h1 align="center">
-  <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px" height="30px" />
-  Welcome to my Digital Universe
-  <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px" height="30px" />
-</h1>
+<!-- Abdul Ahad - GitHub profile README -->
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=8A2BE2&center=true&vCenter=true&random=false&width=600&lines=Full+Stack+Developer;ASP.NET+%26+Angular+Specialist;Node.js+%26+TypeScript+Expert;C%23+Developer;Problem+Solver" alt="Typing SVG" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,100:FF69B4&height=210&section=header&text=Abdul%20Ahad&fontSize=70&fontColor=FFFFFF&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%20C%23%20%C2%B7%20ASP.NET%20%C2%B7%20Angular%20%C2%B7%20TypeScript&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Abdul Ahad - Full-Stack Developer working with C#, ASP.NET, Angular and TypeScript" />
 </div>
 
 <div align="center">
-  <a href="https://linkedin.com/in/abdul-ahad99">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&logoWidth=30" alt="LinkedIn" />
-  </a>
-  <a href="https://stackoverflow.com/users/abdul-ahad">
-    <img src="https://img.shields.io/badge/Stack_Overflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white&logoWidth=30" alt="Stack Overflow" />
-  </a>
-  <a href="mailto:60176083+ahad27@users.noreply.github.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white&logoWidth=30" alt="Email" />
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=620&height=45&lines=%3E+Full-Stack+Developer;%3E+Developer+%40+BASSETTI+INDIA;%3E+C%23+%C2%B7+ASP.NET+%C2%B7+Angular+%C2%B7+TypeScript;%3E+Clean%2C+scalable+API+architecture;%3E+Coding+is+real+pleasure" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=8A2BE2&center=true&vCenter=true&width=620&height=45&lines=%3E+Full-Stack+Developer;%3E+Developer+%40+BASSETTI+INDIA;%3E+C%23+%C2%B7+ASP.NET+%C2%B7+Angular+%C2%B7+TypeScript;%3E+Clean%2C+scalable+API+architecture;%3E+Coding+is+real+pleasure" alt="Typing animation: Full-Stack Developer; Developer at BASSETTI INDIA; C#, ASP.NET, Angular, TypeScript; clean, scalable API architecture; coding is real pleasure" />
+  </picture>
 </div>
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=ahad27&style=for-the-badge&color=blueviolet" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/ahad27?style=for-the-badge&color=blueviolet" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/ahad27?style=for-the-badge&color=blueviolet" alt="Stars" />
-</div>
-
-<br>
-<div align="center">
-  <img src="https://github-widgetbox.vercel.app/api/profile?username=ahad27&data=followers,repositories,stars,commits&theme=radical" alt="GitHub WidgetBox" />
-</div>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/ahad27/ahad27/main/assets/borderseperator.gif" width="100%"/>
-</div>
-
-<h2 align="center">🚀 About Me</h2>
-
-<img align="right" alt="Coding" width="400" src="https://media2.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
-
-<p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=14&duration=3000&pause=1000&color=A020F0&vCenter=true&random=false&width=435&lines=Full+Stack+Developer;C%23+%26+ASP.NET+Developer;Node.js+%26+Angular+Expert;Problem+Solver" alt="Typing SVG" />
+<p align="center">
+  <b>I build API-first business software, from the data model to the screen.</b>
 </p>
 
-> _"Code is like humor. When you have to explain it, it's bad."_ – Cory House
+<p align="center">
+  <a href="https://codewithahad.in"><img src="https://img.shields.io/badge/Portfolio-codewithahad.in-8A2BE2?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio website: codewithahad.in" /></a>
+  <a href="https://linkedin.com/in/abdul-ahad99"><img src="https://img.shields.io/badge/LinkedIn-abdul--ahad99-0A66C2?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiByeD0iMyIgZmlsbD0id2hpdGUiLz48dGV4dCB4PSIxMiIgeT0iMTguNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjE2IiBmaWxsPSIjMEE2NkMyIj5pbjwvdGV4dD48L3N2Zz4%3D" alt="LinkedIn profile: abdul-ahad99" /></a>
+  <a href="https://x.com/AbdulAh79712323"><img src="https://img.shields.io/badge/X-@AbdulAh79712323-000000?style=flat-square&logo=x&logoColor=white" alt="X profile: @AbdulAh79712323" /></a>
+  <br />
+  <img src="https://komarev.com/ghpvc/?username=ahad27&style=flat-square&color=8A2BE2&label=Profile+views" alt="Profile view counter" />
+  <a href="https://codewithahad.in"><img src="https://img.shields.io/website?url=https%3A%2F%2Fcodewithahad.in&style=flat-square&label=codewithahad.in&up_message=online&up_color=8A2BE2&down_message=offline" alt="Portfolio website status" /></a>
+</p>
 
-I'm a highly motivated and results-oriented Full-Stack Developer with 3+ years of experience crafting engaging web and mobile applications using C#, ASP.NET, Angular, Node.js, TypeScript, and other frameworks. I have a proven ability to translate complex requirements into intuitive and efficient solutions and am passionate about building user-centric experiences that drive business value.
+<div align="center">
+<table>
+  <tr>
+    <td align="center"><sub>ROLE</sub><br /><b>Developer</b></td>
+    <td align="center"><sub>COMPANY</sub><br /><b>BASSETTI INDIA</b></td>
+    <td align="center"><sub>EXPERIENCE</sub><br /><b>3+ years</b></td>
+    <td align="center"><sub>BASED IN</sub><br /><b>Kolkata, India</b></td>
+  </tr>
+</table>
+</div>
 
-My strengths include problem-solving (solving complex bugs and issues with minimum time), collaboration (working closely with cross-functional teams to deliver projects on time), and leadership (leading development teams to speed up development).
+<p align="center">
+  <sub><b>Quick links</b></sub><br />
+  <a href="#about"><kbd>About</kbd></a>&nbsp;
+  <a href="#experience"><kbd>Experience</kbd></a>&nbsp;
+  <a href="#tech-stack"><kbd>Tech stack</kbd></a>&nbsp;
+  <a href="#featured-work"><kbd>Featured work</kbd></a>&nbsp;
+  <a href="#github-analytics"><kbd>GitHub analytics</kbd></a>&nbsp;
+  <a href="#education"><kbd>Education</kbd></a>&nbsp;
+  <a href="#get-in-touch"><kbd>Contact</kbd></a>
+</p>
+
+<br />
+
+## About
+
+<img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="22" height="22" alt="Waving hand" /> Hi, I'm **Abdul Ahad**, a results-oriented **Full-Stack Developer from Kolkata, India** with **3+ years of experience** building web and mobile applications with **C#, ASP.NET, Angular, Node.js and TypeScript**. I turn complex requirements into intuitive, efficient solutions and care about user-centric experiences that drive business value.
+
+```typescript
+// $ whoami --verbose
+const ahad = {
+  role:       "Developer @ BASSETTI INDIA",
+  title:      "Full-Stack Developer",
+  location:   "Kolkata, India",
+  experience: "3+ years",
+
+  stack: {
+    backend:  ["C#", "ASP.NET / .NET", "Node.js", "Express"],
+    frontend: ["Angular", "TypeScript"],
+    data:     ["SQL Server", "MySQL", "MongoDB"],
+  },
+
+  strengths: [
+    "Clean, scalable API architecture",
+    "Dynamic database models & query optimisation",
+    "Payment-gateway integrations",
+    "Leading development teams to speed up delivery",
+  ],
+
+  currentlyLearning: ["Advanced API architectures", "Database optimisation techniques"],
+  openTo:            "Collaborating on open-source projects",
+  askMeAbout:        ["C#", "ASP.NET", "Node.js", "Angular", "TypeScript"],
+} as const;
+```
 
 <details>
-<summary><b>🔍 More About Me</b></summary>
-<br>
-<p>
-I excel at building clean and scalable API architectures for smooth performance, developing dynamic database models for applications, and optimizing database queries and server configurations to improve site speed. I'm also experienced in collaborating with third-party providers to integrate payment gateways for online payments.
-</p>
-<p>
-My development philosophy centers around writing maintainable, well-documented code that solves real problems. I'm adaptable to new technologies and frameworks, and I pride myself on my ability to communicate technical concepts clearly and concisely.
-</p>
+<summary><b>More about how I work</b></summary>
+<br />
+
+- **Problem-solving:** tracking down complex bugs and issues and resolving them in minimum time.
+- **Collaboration:** working closely with cross-functional teams to deliver projects on time.
+- **Leadership:** leading development teams and distributing work to speed up delivery.
+- **Craft:** writing maintainable, well-documented code that solves real problems, and explaining technical concepts clearly and concisely.
+- **Adaptability:** picking up new technologies and frameworks quickly when a project calls for them.
+
 </details>
 
-### What I'm Up To:
+<p align="right"><sub><a href="#top">Back to top &uarr;</a></sub></p>
 
--   🔭 I'm currently working as a **Developer at BASSETTI INDIA**
--   🌱 I'm learning **advanced API architectures and database optimization techniques**
--   👯 I'm looking to collaborate on **open source projects**
--   💬 Ask me about **C#, ASP.NET, Node.js, Angular, or TypeScript**
--   📫 How to reach me: **Connect with me on LinkedIn or send me an email**
--   ⚡ Fun fact: **I enjoy solving complex problems and optimizing performance**
+## Experience
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
-</div>
+```console
+$ git log --oneline career
+* 2022-08  (HEAD -> present)  Developer @ BASSETTI INDIA
+* 2022                        Graduated: B.Tech, Computer Science & Engineering
+* 2021-07                     Intern Developer @ BASSETTI INDIA
+* 2018                        Higher Secondary; started B.Tech (CSE)
+* 2015                        Secondary education
+```
 
-<h2 align="center">💼 Professional Experience</h2>
+### Developer · BASSETTI INDIA
+<sub><kbd>08/2022 - Present</kbd> &nbsp;Kolkata, India</sub>
 
-<div align="center">
-  <table>
-    <tr>
-      <td>
-        <div>
-          <h3>Developer</h3>
-          <p><strong>BASSETTI INDIA</strong> | 08/2022 - Present | Kolkata, INDIA</p>
-          <ul>
-            <li>Working with software architecture, API development, database management and work distribution into team members</li>
-            <li>Building clean and scalable API architecture for smooth performance</li>
-            <li>Building dynamic database models for Fintech applications</li>
-            <li>Collaborating with third-party providers to integrate payment gateways for online payments</li>
-            <li>Improving site speed by optimizing database queries and server configurations</li>
-            <li>Developing new and existing command line applications for company's products for performance improvement</li>
-          </ul>
-        </div>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <div>
-          <h3>Intern Developer</h3>
-          <p><strong>BASSETTI INDIA</strong> | 07/2021 - 07/2022 | Kolkata, INDIA</p>
-          <ul>
-            <li>Developed modules of applications and command line EXEs using Node.js, ASP.NET, TypeScript, and C#</li>
-            <li>Built scalable modules and command line EXEs for smooth performance</li>
-            <li>Collaborated with developers to increase productivity</li>
-            <li>Collaborated with third-party providers to integrate payment gateways</li>
-            <li>Developed new and existing command line applications for company's products</li>
-          </ul>
-        </div>
-      </td>
-    </tr>
-  </table>
-</div>
+- Working across software architecture, API development and database management, and distributing work among team members
+- Building clean and scalable API architecture for smooth performance
+- Building dynamic database models for fintech applications
+- Collaborating with third-party providers to integrate payment gateways for online payments
+- Improving site speed by optimising database queries and server configurations
+- Developing new and existing command-line applications for the company's products to improve performance
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/ahad27/ahad27/main/assets/borderseperator.gif" width="100%"/>
-</div>
+<details>
+<summary><b>Intern Developer · BASSETTI INDIA</b> &nbsp;<sub><kbd>07/2021 - 07/2022</kbd> &nbsp;Kolkata, India</sub></summary>
+<br />
 
-<h2 align="center">🎯 Skills Progress</h2>
+- Developed application modules and command-line EXEs using Node.js, ASP.NET, TypeScript and C#
+- Built scalable modules and command-line EXEs for smooth performance
+- Collaborated with developers to increase productivity
+- Collaborated with third-party providers to integrate payment gateways
+- Developed new and existing command-line applications for the company's products
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center">
-        <h3>Frontend Development</h3>
-        <table>
-          <tr>
-            <td width="150" align="right"><strong>JavaScript</strong></td>
-            <td width="300" align="left">
-              <img src="https://img.shields.io/badge/95%25-A020F0?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript 95%" />
-            </td>
-          </tr>
-          <tr>
-            <td width="150" align="right"><strong>React.js</strong></td>
-            <td width="300" align="left">
-              <img src="https://img.shields.io/badge/90%25-A020F0?style=for-the-badge&logo=react&logoColor=white" alt="React.js 90%" />
-            </td>
-          </tr>
-          <tr>
-            <td width="150" align="right"><strong>Angular</strong></td>
-            <td width="300" align="left">
-              <img src="https://img.shields.io/badge/85%25-A020F0?style=for-the-badge&logo=angular&logoColor=white" alt="Angular 85%" />
-            </td>
-          </tr>
-          <tr>
-            <td width="150" align="right"><strong>HTML/CSS</strong></td>
-            <td width="300" align="left">
-              <img src="https://img.shields.io/badge/90%25-A020F0?style=for-the-badge&logo=html5&logoColor=white" alt="HTML/CSS 90%" />
-            </td>
-          </tr>
-        </table>
-      </td>
-    </tr>
-    <tr>
-      <td align="center">
-        <h3>Backend Development</h3>
-        <table>
-          <tr>
-            <td width="150" align="right"><strong>Node.js</strong></td>
-            <td width="300" align="left">
-              <img src="https://img.shields.io/badge/90%25-A020F0?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js 90%" />
-            </td>
-          </tr>
-          <tr>
-            <td width="150" align="right"><strong>Express.js</strong></td>
-            <td width="300" align="left">
-              <img src="https://img.shields.io/badge/85%25-A020F0?style=for-the-badge&logo=express&logoColor=white" alt="Express.js 85%" />
-            </td>
-          </tr>
-          <tr>
-            <td width="150" align="right"><strong>C#</strong></td>
-            <td width="300" align="left">
-              <img src="https://img.shields.io/badge/90%25-A020F0?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C# 90%" />
-            </td>
-          </tr>
-          <tr>
-            <td width="150" align="right"><strong>ASP.NET</strong></td>
-            <td width="300" align="left">
-              <img src="https://img.shields.io/badge/85%25-A020F0?style=for-the-badge&logo=.net&logoColor=white" alt="ASP.NET 85%" />
-            </td>
-          </tr>
-        </table>
-      </td>
-    </tr>
-    <tr>
-      <td align="center">
-        <h3>Database & Cloud</h3>
-        <table>
-          <tr>
-            <td width="150" align="right"><strong>MongoDB</strong></td>
-            <td width="300" align="left">
-              <img src="https://img.shields.io/badge/90%25-A020F0?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB 90%" />
-            </td>
-          </tr>
-          <tr>
-            <td width="150" align="right"><strong>MySQL</strong></td>
-            <td width="300" align="left">
-              <img src="https://img.shields.io/badge/85%25-A020F0?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL 85%" />
-            </td>
-          </tr>
-          <tr>
-            <td width="150" align="right"><strong>SQL Server</strong></td>
-            <td width="300" align="left">
-              <img src="https://img.shields.io/badge/80%25-A020F0?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" alt="SQL Server 80%" />
-            </td>
-          </tr>
-          <tr>
-            <td width="150" align="right"><strong>Git</strong></td>
-            <td width="300" align="left">
-              <img src="https://img.shields.io/badge/90%25-A020F0?style=for-the-badge&logo=git&logoColor=white" alt="Git 90%" />
-            </td>
-          </tr>
-        </table>
-      </td>
-    </tr>
-  </table>
-</div>
+</details>
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
-</div>
+<p align="right"><sub><a href="#top">Back to top &uarr;</a></sub></p>
 
-<h2 align="center">💻 Tech Stack & Skills</h2>
+## Tech stack
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,python,html,css,cs,java,php,dart&theme=dark&perline=9" alt="Programming Languages" />
-  <br><br>
-
-  <details open>
-    <summary><b>🔧 Languages</b></summary>
-    <br>
-    <p>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" />
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-      <img src="https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#" />
-      <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white" alt="Java" />
-      <img src="https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-      <img src="https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
-    </p>
-  </details>
-
-  <details open>
-    <summary><b>🧩 Frameworks & Libraries</b></summary>
-    <br>
-    <p>
-      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-      <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-      <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
-      <img src="https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" />
-      <img src="https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white" alt=".NET" />
-      <img src="https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white" alt="Flutter" />
-      <img src="https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
-      <img src="https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white" alt="SASS" />
-      <img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="TailwindCSS" />
-      <img src="https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white" alt="Redux" />
-      <img src="https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
-    </p>
-  </details>
-
-  <details open>
-    <summary><b>🗄️ Databases & Cloud</b></summary>
-    <br>
-    <p>
-      <img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-      <img src="https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-      <img src="https://img.shields.io/badge/Microsoft%20SQL%20Sever-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white" alt="Microsoft SQL Server" />
-      <img src="https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase" />
-      <img src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-      <img src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS" />
-      <img src="https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure" />
-      <img src="https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white" alt="Google Cloud" />
-    </p>
-  </details>
-
-  <details open>
-    <summary><b>🛠️ Tools & Technologies</b></summary>
-    <br>
-    <p>
-      <img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-      <img src="https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
-      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-      <img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-      <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
-      <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-      <img src="https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins" />
-      <img src="https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
-      <img src="https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" alt="GraphQL" />
-      <img src="https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
-      <img src="https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
-    </p>
-  </details>
-</div>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
-</div>
-
-<h2 align="center">📊 GitHub Analytics</h2>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
-</div>
+**Core stack** <sub>· the technologies behind my professional work</sub>
 
 <p align="center">
-  <a href="https://github.com/ahad27">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=ahad27&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=true" />
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=ahad27&layout=compact&langs_count=8&theme=radical&hide_border=true" />
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs,dotnet,angular,ts,nodejs,express,mysql,mongodb,git&theme=dark&perline=9" />
+    <img src="https://skillicons.dev/icons?i=cs,dotnet,angular,ts,nodejs,express,mysql,mongodb,git&theme=light&perline=9" alt="Core stack: C#, .NET, Angular, TypeScript, Node.js, Express, MySQL, MongoDB, Git" />
+  </picture>
+  <br />
+  <sub>C# · ASP.NET / .NET · Angular · TypeScript · Node.js · Express · Microsoft SQL Server · MySQL · MongoDB · Git</sub>
+</p>
+
+<details>
+<summary><b>Full toolbox, grouped by domain</b></summary>
+<br />
+
+<p align="center">
+  <b>Languages</b><br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs,ts,js,python,java,php,dart&theme=dark&perline=7" />
+    <img src="https://skillicons.dev/icons?i=cs,ts,js,python,java,php,dart&theme=light&perline=7" alt="Languages: C#, TypeScript, JavaScript, Python, Java, PHP, Dart" />
+  </picture>
 </p>
 
 <p align="center">
-  <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=ahad27&theme=radical&hide_border=true" />
+  <b>Backend &amp; APIs</b><br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=dotnet,nodejs,express,graphql&theme=dark&perline=7" />
+    <img src="https://skillicons.dev/icons?i=dotnet,nodejs,express,graphql&theme=light&perline=7" alt="Backend and APIs: .NET / ASP.NET, Node.js, Express, GraphQL" />
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ahad27&theme=radical" width="90%" />
+  <b>Frontend</b><br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=angular,react,nextjs,redux,html,css,sass,tailwind,bootstrap&theme=dark&perline=7" />
+    <img src="https://skillicons.dev/icons?i=angular,react,nextjs,redux,html,css,sass,tailwind,bootstrap&theme=light&perline=7" alt="Frontend: Angular, React, Next.js, Redux, HTML5, CSS3, Sass, Tailwind CSS, Bootstrap" />
+  </picture>
 </p>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
-</div>
-
-<h2 align="center">🏆 GitHub Achievements</h2>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ahad27&theme=radical&no-frame=true&no-bg=false&margin-w=15&margin-h=15&column=7" width="100%" />
+  <b>Mobile</b><br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter,androidstudio&theme=dark&perline=7" />
+    <img src="https://skillicons.dev/icons?i=flutter,androidstudio&theme=light&perline=7" alt="Mobile: Flutter, Android" />
+  </picture>
 </p>
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
-</div>
+<p align="center">
+  <b>Databases</b><br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql,mongodb,postgres,firebase&theme=dark&perline=7" />
+    <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,firebase&theme=light&perline=7" alt="Databases: MySQL, MongoDB, PostgreSQL, Firebase" />
+  </picture>
+  <br /><sub>+ Microsoft SQL Server</sub>
+</p>
 
-<h2 align="center">🔝 Top Contributions</h2>
+<p align="center">
+  <b>Cloud &amp; DevOps</b><br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws,azure,gcp,docker,kubernetes,jenkins,nginx,linux&theme=dark&perline=7" />
+    <img src="https://skillicons.dev/icons?i=aws,azure,gcp,docker,kubernetes,jenkins,nginx,linux&theme=light&perline=7" alt="Cloud and DevOps: AWS, Azure, Google Cloud, Docker, Kubernetes, Jenkins, Nginx, Linux" />
+  </picture>
+</p>
 
-<div align="center">
-  <img src="https://github-contributor-stats.vercel.app/api?username=ahad27&limit=5&theme=radical&combine_all_yearly_contributions=true" alt="Top Contributed Repos" />
-</div>
+<p align="center">
+  <b>Tooling</b><br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,postman,figma&theme=dark&perline=7" />
+    <img src="https://skillicons.dev/icons?i=git,github,postman,figma&theme=light&perline=7" alt="Tooling: Git, GitHub, Postman, Figma" />
+  </picture>
+  <br /><sub>+ Jira</sub>
+</p>
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
-</div>
+</details>
 
-<h2 align="center">📌 Featured Projects</h2>
+<p align="right"><sub><a href="#top">Back to top &uarr;</a></sub></p>
 
-<div align="center">
-  <table>
-    <tr>
-      <td width="50%">
-        <h3 align="center">TxNeo APIs</h3>
-        <div align="center">
-          <a href="https://github.com/ahad27/BlogOfCovidCrisis" target="_blank">
-            <img src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=ahad27&repo=BlogOfCovidCrisis&theme=radical&hide_border=true" width="100%" alt="BlogOfCovidCrisis" />
-          </a>
-          <p><strong>C#, .NET Framework, Git</strong> - A specialized project providing a tailored RESTful API solution for the flagship product, Teexma. This application serves as a dedicated interface, offering customized functionality.</p>
-          <p><strong>Team:</strong> 3 API Developers, 1 Server manager, Project Manager</p>
-        </div>
-      </td>
-      <td width="50%">
-        <h3 align="center">Spin Cab</h3>
-        <div align="center">
-          <a href="https://github.com/ahad27/SimpleCalculator" target="_blank">
-            <img src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=ahad27&repo=SimpleCalculator&theme=radical&hide_border=true" width="100%" alt="SimpleCalculator" />
-          </a>
-          <p><strong>Android, Java, Socket IO, Git</strong> - A customized fintech car rental platform connecting customers to drivers easily with transparent communication between drivers, agents, and organization.</p>
-          <p><strong>Team:</strong> 3 API Developers, 1 Server manager, 4 Frontend Developers, Project Manager</p>
-        </div>
-      </td>
-    </tr>
-    <tr>
-      <td width="50%">
-        <h3 align="center">Holiday Management Application</h3>
-        <div align="center">
-          <p><strong>C#, .NET Framework, LDAP, Google Authentication, Angular, TypeScript, Git</strong> - An application developed to manage holidays of every employee of the organization with valid reasons.</p>
-          <p><strong>Team:</strong> 2 API Developers, 1 Server manager, 2 Frontend Developers, Project Manager</p>
-        </div>
-      </td>
-      <td width="50%">
-        <h3 align="center">Cococherri</h3>
-        <div align="center">
-          <p><strong>Angular, Node.js, TypeScript, MySQL, Git</strong> - A dynamic e-commerce website that redefines the cake-buying experience with a rich catalog of cakes, from classics to customizable creations.</p>
-          <p><strong>Team:</strong> 2 Frontend Developers, 1 Server manager, 1 Project Manager</p>
-        </div>
-      </td>
-    </tr>
-    <tr>
-      <td width="50%" colspan="2">
-        <h3 align="center">UML Web Application</h3>
-        <div align="center">
-          <p><strong>C#, .NET Framework, LDAP, GoJs, Angular, TypeScript, Git</strong> - An application developed to create class diagrams with attributes and links to represent complex business logic for the organization.</p>
-          <p><strong>Team:</strong> 2 API Developers, 1 Server manager, 2 Frontend Developers, Project Manager</p>
-        </div>
-      </td>
-    </tr>
-  </table>
-</div>
+## Featured work
 
-<div align="center">
-  <a href="https://github.com/ahad27?tab=repositories" target="_blank">
-    <img src="https://img.shields.io/badge/View%20All%20Repositories-See%20More%20Projects-blueviolet?style=for-the-badge&logo=github" alt="View All Repositories" />
+### Professional projects
+<sub>Professional and client work. The source code is private, so there are no public repositories to link.</sub>
+
+<b>TxNeo APIs</b><br />
+<sub><code>C#</code> <code>.NET Framework</code> <code>Git</code></sub>
+
+A specialised project providing a tailored RESTful API solution for the flagship product, Teexma. The application serves as a dedicated interface offering customised functionality.
+
+<sub><b>Team</b> · 3 API developers · 1 server manager · project manager</sub>
+
+<b>Spin Cab</b><br />
+<sub><code>Android</code> <code>Java</code> <code>Socket.IO</code> <code>Git</code></sub>
+
+A customised fintech car-rental platform connecting customers to drivers easily, with transparent communication between drivers, agents and the organisation.
+
+<sub><b>Team</b> · 3 API developers · 1 server manager · 4 frontend developers · project manager</sub>
+
+<b>Holiday Management Application</b><br />
+<sub><code>C#</code> <code>.NET Framework</code> <code>LDAP</code> <code>Google Auth</code> <code>Angular</code> <code>TypeScript</code> <code>Git</code></sub>
+
+An application developed to manage the holidays of every employee in the organisation, each with a valid reason.
+
+<sub><b>Team</b> · 2 API developers · 1 server manager · 2 frontend developers · project manager</sub>
+
+<b>Cococherri</b><br />
+<sub><code>Angular</code> <code>Node.js</code> <code>TypeScript</code> <code>MySQL</code> <code>Git</code></sub>
+
+A dynamic e-commerce website that redefines the cake-buying experience, with a rich catalogue from classics to customisable creations.
+
+<sub><b>Team</b> · 2 frontend developers · 1 server manager · 1 project manager</sub>
+
+<b>UML Web Application</b><br />
+<sub><code>C#</code> <code>.NET Framework</code> <code>LDAP</code> <code>GoJS</code> <code>Angular</code> <code>TypeScript</code> <code>Git</code></sub>
+
+An application developed to create class diagrams with attributes and links, representing complex business logic for the organisation.
+
+<sub><b>Team</b> · 2 API developers · 1 server manager · 2 frontend developers · project manager</sub>
+
+### Open source and side projects
+
+<p align="center">
+  <a href="https://github.com/ahad27/task-follow-up">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=ahad27&repo=task-follow-up&hide_border=true&bg_color=00000000&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9" />
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=ahad27&repo=task-follow-up&hide_border=true&bg_color=00000000&title_color=8A2BE2&icon_color=8A2BE2&text_color=57606A" alt="task-follow-up repository: Angular and TypeScript follow-up platform" />
+    </picture>
   </a>
-</div>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
-</div>
-
-<h2 align="center">🎓 Education & Certifications</h2>
-
-<div align="center">
-  <table>
-    <tr>
-      <td width="100%">
-        <h3 align="center">Education</h3>
-        <div align="center">
-          <img src="https://img.shields.io/badge/Bachelor_of_Technology-Computer_Science_and_Engineering-A020F0?style=for-the-badge" alt="Bachelor's Degree" />
-          <p><strong>Graduated: 2022</strong></p>
-          <p>Core curriculum in algorithms, data structures, and software development.</p>
-          <br>
-          <img src="https://img.shields.io/badge/Higher_Secondary-2018-A020F0?style=for-the-badge" alt="Higher Secondary" />
-          <p><strong>Completed: 2018</strong></p>
-          <br>
-          <img src="https://img.shields.io/badge/Secondary-2015-A020F0?style=for-the-badge" alt="Secondary" />
-          <p><strong>Completed: 2015</strong></p>
-        </div>
-      </td>
-    </tr>
-  </table>
-</div>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
-</div>
-
-<h2 align="center">💭 Programming Quote</h2>
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote" />
-</div>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
-</div>
-
-<h2 align="center">📊 Coding Activity</h2>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ahad27&theme=radical&hide_border=true&area=true" width="90%" alt="Contribution Graph" />
-</div>
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ahad27&theme=radical" alt="Coding Activity" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ahad27&theme=radical" alt="Top Languages by Repo" />
-</div>
-
-<div align="center">
-  <p>
-    <img src="https://img.shields.io/badge/WakaTime-Weekly_Stats-brightgreen?style=for-the-badge&logo=wakatime&logoColor=white" alt="WakaTime" />
-    <br>
-    <em>Connect your WakaTime account to display your coding stats here</em>
-    <br>
-    <a href="https://wakatime.com/" target="_blank">Sign up for WakaTime</a>
-  </p>
-</div>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
-</div>
-
-<h2 align="center">📝 Latest Blog Posts</h2>
-
-<div align="center">
-  <table>
-    <tr>
-      <td>
-        <a href="#" target="_blank">
-          <img src="https://img.shields.io/badge/Medium-Building_Scalable_Microservices_with_Node.js-12100E?style=for-the-badge&logo=medium" alt="Medium Article 1" />
-        </a>
-        <p>Learn how to design and implement scalable microservices architecture using Node.js and Docker.</p>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <a href="#" target="_blank">
-          <img src="https://img.shields.io/badge/Dev.to-Advanced_React_Patterns_for_Enterprise_Applications-0A0A0A?style=for-the-badge&logo=dev.to" alt="Dev.to Article" />
-        </a>
-        <p>Explore advanced React patterns that can help you build maintainable and scalable enterprise applications.</p>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <a href="#" target="_blank">
-          <img src="https://img.shields.io/badge/Medium-Mastering_AWS_Lambda_for_Serverless_Applications-12100E?style=for-the-badge&logo=medium" alt="Medium Article 2" />
-        </a>
-        <p>A comprehensive guide to building serverless applications with AWS Lambda and API Gateway.</p>
-      </td>
-    </tr>
-  </table>
-</div>
-
-<div align="center">
-  <a href="#" target="_blank">
-    <img src="https://img.shields.io/badge/View_All_Articles-Read_More_on_My_Blog-blueviolet?style=for-the-badge" alt="View All Articles" />
+  <a href="https://github.com/ahad27/TravelWebPage">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=ahad27&repo=TravelWebPage&hide_border=true&bg_color=00000000&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9" />
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=ahad27&repo=TravelWebPage&hide_border=true&bg_color=00000000&title_color=8A2BE2&icon_color=8A2BE2&text_color=57606A" alt="TravelWebPage repository: travel agency web page in JavaScript" />
+    </picture>
   </a>
-</div>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
-</div>
-
-<h2 align="center">⏳ My Development Journey</h2>
-
-<div align="center">
-  <table>
-    <tr>
-      <td>
-        <div align="center">
-          <img src="https://img.shields.io/badge/2022-Present-A020F0?style=for-the-badge" alt="2022-Present" />
-          <h3>Developer</h3>
-          <p>Working with software architecture, API development, and database management at BASSETTI INDIA.</p>
-        </div>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <div align="center">
-          <img src="https://img.shields.io/badge/2021-2022-A020F0?style=for-the-badge" alt="2021-2022" />
-          <h3>Intern Developer</h3>
-          <p>Developed modules of applications and command line EXEs at BASSETTI INDIA.</p>
-        </div>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <div align="center">
-          <img src="https://img.shields.io/badge/2018-2022-A020F0?style=for-the-badge" alt="2018-2022" />
-          <h3>Bachelor of Technology</h3>
-          <p>Studied Computer Science and Engineering, building a strong foundation in software development.</p>
-        </div>
-      </td>
-    </tr>
-  </table>
-</div>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
-</div>
-
-<h2 align="center">🌐 Connect With Me</h2>
-
-<div align="center">
-  <a href="https://linkedin.com/in/abdul-ahad99">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&logoWidth=30" alt="LinkedIn" />
+  <a href="https://github.com/ahad27/CovidStatus">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=ahad27&repo=CovidStatus&hide_border=true&bg_color=00000000&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9" />
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=ahad27&repo=CovidStatus&hide_border=true&bg_color=00000000&title_color=8A2BE2&icon_color=8A2BE2&text_color=57606A" alt="CovidStatus repository: Covid-19 world status in JavaScript" />
+    </picture>
   </a>
-  <a href="https://twitter.com/yourusername">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white&logoWidth=30" alt="Twitter" />
+  <a href="https://github.com/ahad27/DigitalClock">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=ahad27&repo=DigitalClock&hide_border=true&bg_color=00000000&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9" />
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=ahad27&repo=DigitalClock&hide_border=true&bg_color=00000000&title_color=8A2BE2&icon_color=8A2BE2&text_color=57606A" alt="DigitalClock repository: responsive digital clock in JavaScript" />
+    </picture>
   </a>
-  <a href="mailto:your-email@example.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white&logoWidth=30" alt="Email" />
-  </a>
-  <a href="https://dev.to/yourusername">
-    <img src="https://img.shields.io/badge/DEV.TO-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white&logoWidth=30" alt="Dev.to" />
-  </a>
-  <a href="https://medium.com/@yourusername">
-    <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white&logoWidth=30" alt="Medium" />
-  </a>
-  <a href="https://www.youtube.com/c/yourchannel">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white&logoWidth=30" alt="YouTube" />
-  </a>
-</div>
+</p>
+
+<details>
+<summary><b>More public repositories</b></summary>
+<br />
+
+| Repository | What it is |
+| :-- | :-- |
+| [BlogOfCovidCrisis](https://github.com/ahad27/BlogOfCovidCrisis) | HTML blog about the Covid-19 crisis |
+| [TipCalculator](https://github.com/ahad27/TipCalculator) | Tip calculator |
+| [SimpleRestaurant](https://github.com/ahad27/SimpleRestaurant) | Simple restaurant web page |
+
+</details>
+
+<p align="center">
+  <a href="https://github.com/ahad27?tab=repositories"><img src="https://img.shields.io/badge/Browse-all_repositories-8A2BE2?style=flat-square&logo=github&logoColor=white" alt="Browse all of ahad27's repositories" /></a>
+</p>
+
+<p align="right"><sub><a href="#top">Back to top &uarr;</a></sub></p>
+
+## GitHub analytics
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ahad27&show_icons=true&hide=stars,commits,contribs&hide_border=true&bg_color=00000000&title_color=A78BFA&icon_color=A78BFA&ring_color=A78BFA&text_color=C9D1D9" />
+    <img src="https://github-readme-stats.vercel.app/api?username=ahad27&show_icons=true&hide=stars,commits,contribs&hide_border=true&bg_color=00000000&title_color=8A2BE2&icon_color=8A2BE2&ring_color=8A2BE2&text_color=57606A" alt="GitHub stats for ahad27: pull requests, issues and overall rank" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ahad27&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&title_color=A78BFA&text_color=C9D1D9" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahad27&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&title_color=8A2BE2&text_color=57606A" alt="Most used languages across ahad27's public repositories" />
+  </picture>
+  <br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ahad27&theme=github_dark" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ahad27&theme=github" width="400" alt="Repositories per language" />
+  </picture>
+</p>
+
+### Contribution snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ahad27/ahad27/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ahad27/ahad27/output/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/ahad27/ahad27/output/github-snake.svg" width="100%" alt="Snake animation eating ahad27's GitHub contribution graph" />
+  </picture>
+</p>
+
+<p align="right"><sub><a href="#top">Back to top &uarr;</a></sub></p>
+
+## Education
+
+| Qualification | Field | Year |
+| :-- | :-- | :-: |
+| **Bachelor of Technology** | Computer Science and Engineering | `2018 - 2022` |
+| **Higher Secondary** | - | `2018` |
+| **Secondary** | - | `2015` |
+
+<sub>The B.Tech built a solid foundation in algorithms, data structures and software development.</sub>
+
+<p align="right"><sub><a href="#top">Back to top &uarr;</a></sub></p>
+
+## Get in touch
+
+I'm always happy to talk about **C#, ASP.NET, Node.js, Angular or TypeScript**, and I'm open to collaborating on **open-source projects**. The quickest way to reach me is LinkedIn, and you can see more of my work on my portfolio.
+
+<p align="center">
+  <a href="https://codewithahad.in"><img src="https://img.shields.io/badge/Portfolio-codewithahad.in-8A2BE2?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio website: codewithahad.in" /></a>
+  <a href="https://linkedin.com/in/abdul-ahad99"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiByeD0iMyIgZmlsbD0id2hpdGUiLz48dGV4dCB4PSIxMiIgeT0iMTguNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjE2IiBmaWxsPSIjMEE2NkMyIj5pbjwvdGV4dD48L3N2Zz4%3D" alt="Connect on LinkedIn" /></a>
+  <a href="https://x.com/AbdulAh79712323"><img src="https://img.shields.io/badge/X-Follow-000000?style=flat-square&logo=x&logoColor=white" alt="Follow on X" /></a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" />
+    <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light" alt="Random programming quote" />
+  </picture>
+</p>
+
+<p align="center"><a href="#top"><kbd>&uarr; Back to top</kbd></a></p>
 
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,100:8A2BE2&height=120&section=footer&text=Thanks%20for%20visiting&fontSize=24&fontColor=FFFFFF&fontAlignY=72" width="100%" alt="Thanks for visiting" />
 </div>
-
-<h2 align="center">☕ Support My Work</h2>
-
-<div align="center">
-  <p>If you find my projects helpful or enjoy what I do, consider supporting me to keep creating!</p>
-
-  <a href="https://www.buymeacoffee.com/yourusername" target="_blank">
-    <img src="https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me A Coffee" />
-  </a>
-  <a href="https://www.patreon.com/yourusername" target="_blank">
-    <img src="https://img.shields.io/badge/Patreon-F96854?style=for-the-badge&logo=patreon&logoColor=white" alt="Patreon" />
-  </a>
-  <a href="https://ko-fi.com/yourusername" target="_blank">
-    <img src="https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi" />
-  </a>
-</div>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,29&height=120&section=footer&animation=twinkling&fontAlignY=80&text=Thanks%20for%20visiting!&fontSize=30&fontColor=FFFFFF" width="100%" />
-</div>
-
-<div align="center">
-  <img src="https://visitcount.itsvg.in/api?id=ahad27&icon=5&color=10&pretty=true" alt="Visit Count" />
-</div>
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Made%20with%20%E2%9D%A4%EF%B8%8F%20by-Abdul%20Ahad-ff69b4?style=for-the-badge" alt="Made with love by Abdul Ahad" />
-</div>
-
-<!--
-  Note: Some of the links in this README are placeholders.
-  Replace them with your actual content and links:
-
-  1. Update all social media links with your actual usernames
-  2. Replace placeholder project descriptions with your actual project details
-  3. Update education and certification details with your actual information
-  4. Replace placeholder blog posts with your actual articles
-  5. Update work experience with your actual job history
-  6. Connect your WakaTime account if you want to display coding stats
-
-  The border separators are using a publicly available GIF, so they should work without any changes.
--->
