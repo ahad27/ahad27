@@ -1,290 +1,135 @@
-<!-- Abdul Ahad - GitHub profile README -->
+<!-- Abdul Ahad - GitHub profile README (v2) -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,100:FF69B4&height=210&section=header&text=Abdul%20Ahad&fontSize=70&fontColor=FFFFFF&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%20C%23%20%C2%B7%20ASP.NET%20%C2%B7%20Angular%20%C2%B7%20TypeScript&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Abdul Ahad - Full-Stack Developer working with C#, ASP.NET, Angular and TypeScript" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,100:C71585&height=200&section=header&text=Abdul%20Ahad&fontSize=70&fontColor=FFFFFF&fontAlignY=40&animation=fadeIn" width="100%" alt="Abdul Ahad" />
 </div>
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=620&height=45&lines=%3E+Full-Stack+Developer;%3E+Developer+%40+BASSETTI+INDIA;%3E+C%23+%C2%B7+ASP.NET+%C2%B7+Angular+%C2%B7+TypeScript;%3E+Clean%2C+scalable+API+architecture;%3E+Coding+is+real+pleasure" />
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=8A2BE2&center=true&vCenter=true&width=620&height=45&lines=%3E+Full-Stack+Developer;%3E+Developer+%40+BASSETTI+INDIA;%3E+C%23+%C2%B7+ASP.NET+%C2%B7+Angular+%C2%B7+TypeScript;%3E+Clean%2C+scalable+API+architecture;%3E+Coding+is+real+pleasure" alt="Typing animation: Full-Stack Developer; Developer at BASSETTI INDIA; C#, ASP.NET, Angular, TypeScript; clean, scalable API architecture; coding is real pleasure" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=640&height=45&lines=%3E+Clean%2C+scalable+APIs;%3E+Dynamic+data+models+for+fintech;%3E+Payment-gateway+integrations" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=8A2BE2&center=true&vCenter=true&width=640&height=45&lines=%3E+Clean%2C+scalable+APIs;%3E+Dynamic+data+models+for+fintech;%3E+Payment-gateway+integrations" alt="Typing animation: clean, scalable APIs; dynamic data models for fintech; payment-gateway integrations" />
   </picture>
 </div>
 
 <p align="center">
-  <b>I build API-first business software, from the data model to the screen.</b>
+  <b>I build clean, scalable APIs, data models and integrations for business software.</b><br />
+  <sub>Developer at BASSETTI INDIA &nbsp;·&nbsp; Kolkata, India &nbsp;·&nbsp; building production software since 2021</sub>
 </p>
 
 <p align="center">
-  <a href="https://codewithahad.in"><img src="https://img.shields.io/badge/Portfolio-codewithahad.in-8A2BE2?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio website: codewithahad.in" /></a>
-  <a href="https://linkedin.com/in/abdul-ahad99"><img src="https://img.shields.io/badge/LinkedIn-abdul--ahad99-0A66C2?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiByeD0iMyIgZmlsbD0id2hpdGUiLz48dGV4dCB4PSIxMiIgeT0iMTguNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjE2IiBmaWxsPSIjMEE2NkMyIj5pbjwvdGV4dD48L3N2Zz4%3D" alt="LinkedIn profile: abdul-ahad99" /></a>
-  <a href="https://x.com/AbdulAh79712323"><img src="https://img.shields.io/badge/X-@AbdulAh79712323-000000?style=flat-square&logo=x&logoColor=white" alt="X profile: @AbdulAh79712323" /></a>
-  <br />
+  <a href="https://www.codewithahad.in/"><img src="https://img.shields.io/badge/Portfolio-codewithahad.in-8A2BE2?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio website: codewithahad.in" /></a>
+  <a href="https://www.linkedin.com/in/abdul-ahad99/"><img src="https://img.shields.io/badge/LinkedIn-abdul--ahad99-0A66C2?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiByeD0iMyIgZmlsbD0id2hpdGUiLz48dGV4dCB4PSIxMiIgeT0iMTguNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjE2IiBmaWxsPSIjMEE2NkMyIj5pbjwvdGV4dD48L3N2Zz4%3D" alt="LinkedIn profile: abdul-ahad99" /></a>
+  <a href="https://x.com/AbdulAh79712323"><img src="https://img.shields.io/badge/X-@AbdulAh79712323-24292F?style=flat-square&logo=x&logoColor=white&labelColor=57606A" alt="X profile: @AbdulAh79712323" /></a>
   <img src="https://komarev.com/ghpvc/?username=ahad27&style=flat-square&color=8A2BE2&label=Profile+views" alt="Profile view counter" />
-  <a href="https://codewithahad.in"><img src="https://img.shields.io/website?url=https%3A%2F%2Fcodewithahad.in&style=flat-square&label=codewithahad.in&up_message=online&up_color=8A2BE2&down_message=offline" alt="Portfolio website status" /></a>
 </p>
 
-<div align="center">
-<table>
-  <tr>
-    <td align="center"><sub>ROLE</sub><br /><b>Developer</b></td>
-    <td align="center"><sub>COMPANY</sub><br /><b>BASSETTI INDIA</b></td>
-    <td align="center"><sub>EXPERIENCE</sub><br /><b>3+ years</b></td>
-    <td align="center"><sub>BASED IN</sub><br /><b>Kolkata, India</b></td>
-  </tr>
-</table>
-</div>
-
 <p align="center">
-  <sub><b>Quick links</b></sub><br />
   <a href="#about"><kbd>About</kbd></a>&nbsp;
+  <a href="#now"><kbd>Now</kbd></a>&nbsp;
   <a href="#experience"><kbd>Experience</kbd></a>&nbsp;
-  <a href="#tech-stack"><kbd>Tech stack</kbd></a>&nbsp;
   <a href="#featured-work"><kbd>Featured work</kbd></a>&nbsp;
-  <a href="#github-analytics"><kbd>GitHub analytics</kbd></a>&nbsp;
-  <a href="#education"><kbd>Education</kbd></a>&nbsp;
-  <a href="#get-in-touch"><kbd>Contact</kbd></a>
+  <a href="#tech-stack"><kbd>Tech stack</kbd></a>&nbsp;
+  <a href="#education-and-certifications"><kbd>Education and certifications</kbd></a>&nbsp;
+  <a href="#how-i-work"><kbd>How I work</kbd></a>&nbsp;
+  <a href="#get-in-touch"><kbd>Get in touch</kbd></a>
 </p>
 
 <br />
 
 ## About
 
-<img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="22" height="22" alt="Waving hand" /> Hi, I'm **Abdul Ahad**, a results-oriented **Full-Stack Developer from Kolkata, India** with **3+ years of experience** building web and mobile applications with **C#, ASP.NET, Angular, Node.js and TypeScript**. I turn complex requirements into intuitive, efficient solutions and care about user-centric experiences that drive business value.
+Hi, I'm **Abdul Ahad**, a full-stack developer based in **Kolkata, India**.
 
-```typescript
-// $ whoami --verbose
-const ahad = {
-  role:       "Developer @ BASSETTI INDIA",
-  title:      "Full-Stack Developer",
-  location:   "Kolkata, India",
-  experience: "3+ years",
+I joined **BASSETTI INDIA** as an intern in **July 2021** and became a **Developer** in **August 2022**. Since then my work has centred on software architecture, API development and database management, and on distributing work across the team.
 
-  stack: {
-    backend:  ["C#", "ASP.NET / .NET", "Node.js", "Express"],
-    frontend: ["Angular", "TypeScript"],
-    data:     ["SQL Server", "MySQL", "MongoDB"],
-  },
+> *Coding is real pleasure.* &nbsp;My GitHub bio, and still true: I enjoy solving complex problems and optimising performance.
 
-  strengths: [
-    "Clean, scalable API architecture",
-    "Dynamic database models & query optimisation",
-    "Payment-gateway integrations",
-    "Leading development teams to speed up delivery",
-  ],
+## Now
 
-  currentlyLearning: ["Advanced API architectures", "Database optimisation techniques"],
-  openTo:            "Collaborating on open-source projects",
-  askMeAbout:        ["C#", "ASP.NET", "Node.js", "Angular", "TypeScript"],
-} as const;
-```
-
-<details>
-<summary><b>More about how I work</b></summary>
-<br />
-
-- **Problem-solving:** tracking down complex bugs and issues and resolving them in minimum time.
-- **Collaboration:** working closely with cross-functional teams to deliver projects on time.
-- **Leadership:** leading development teams and distributing work to speed up delivery.
-- **Craft:** writing maintainable, well-documented code that solves real problems, and explaining technical concepts clearly and concisely.
-- **Adaptability:** picking up new technologies and frameworks quickly when a project calls for them.
-
-</details>
-
-<p align="right"><sub><a href="#top">Back to top &uarr;</a></sub></p>
+- **Latest public repository:** [`task-follow-up`](https://github.com/ahad27/task-follow-up), a team task and daily follow-up platform built with Angular, NgRx and Firebase
+- **Learning** advanced API architectures and database optimisation techniques
+- **Recently completed** DevOps and AWS course certifications (Intellipaat, December 2025)
+- **Exploring** machine learning and data science with Python, and mobile development with Flutter and Ionic
+- **Open to** collaborating on open-source projects
 
 ## Experience
 
-```console
-$ git log --oneline career
-* 2022-08  (HEAD -> present)  Developer @ BASSETTI INDIA
-* 2022                        Graduated: B.Tech, Computer Science & Engineering
-* 2021-07                     Intern Developer @ BASSETTI INDIA
-* 2018                        Higher Secondary; started B.Tech (CSE)
-* 2015                        Secondary education
-```
-
 ### Developer · BASSETTI INDIA
-<sub><kbd>08/2022 - Present</kbd> &nbsp;Kolkata, India</sub>
+08/2022 – Present &nbsp;·&nbsp; 4+ years &nbsp;·&nbsp; Kolkata, India
 
-- Working across software architecture, API development and database management, and distributing work among team members
-- Building clean and scalable API architecture for smooth performance
-- Building dynamic database models for fintech applications
-- Collaborating with third-party providers to integrate payment gateways for online payments
-- Improving site speed by optimising database queries and server configurations
-- Developing new and existing command-line applications for the company's products to improve performance
+- **Architecture and leadership:** work across software architecture, API development and database management, and distribute work among team members.
+- **APIs:** build clean, scalable API architecture.
+- **Data:** build dynamic database models for fintech applications.
+- **Payments:** integrate payment gateways with third-party providers.
+- **Performance:** improve site speed by optimising database queries and server configurations.
+- **Tooling:** develop new and existing command-line applications for the company's products, to improve their performance.
 
-<details>
-<summary><b>Intern Developer · BASSETTI INDIA</b> &nbsp;<sub><kbd>07/2021 - 07/2022</kbd> &nbsp;Kolkata, India</sub></summary>
-<br />
+### Intern Developer · BASSETTI INDIA
+07/2021 – 07/2022 &nbsp;·&nbsp; 1 year &nbsp;·&nbsp; Kolkata, India
 
-- Developed application modules and command-line EXEs using Node.js, ASP.NET, TypeScript and C#
-- Built scalable modules and command-line EXEs for smooth performance
-- Collaborated with developers to increase productivity
-- Collaborated with third-party providers to integrate payment gateways
-- Developed new and existing command-line applications for the company's products
-
-</details>
-
-<p align="right"><sub><a href="#top">Back to top &uarr;</a></sub></p>
-
-## Tech stack
-
-**Core stack** <sub>· the technologies behind my professional work</sub>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs,dotnet,angular,ts,nodejs,express,mysql,mongodb,git&theme=dark&perline=9" />
-    <img src="https://skillicons.dev/icons?i=cs,dotnet,angular,ts,nodejs,express,mysql,mongodb,git&theme=light&perline=9" alt="Core stack: C#, .NET, Angular, TypeScript, Node.js, Express, MySQL, MongoDB, Git" />
-  </picture>
-  <br />
-  <sub>C# · ASP.NET / .NET · Angular · TypeScript · Node.js · Express · Microsoft SQL Server · MySQL · MongoDB · Git</sub>
-</p>
-
-<details>
-<summary><b>Full toolbox, grouped by domain</b></summary>
-<br />
-
-<p align="center">
-  <b>Languages</b><br />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs,ts,js,python,java,php,dart&theme=dark&perline=7" />
-    <img src="https://skillicons.dev/icons?i=cs,ts,js,python,java,php,dart&theme=light&perline=7" alt="Languages: C#, TypeScript, JavaScript, Python, Java, PHP, Dart" />
-  </picture>
-</p>
-
-<p align="center">
-  <b>Backend &amp; APIs</b><br />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=dotnet,nodejs,express,graphql&theme=dark&perline=7" />
-    <img src="https://skillicons.dev/icons?i=dotnet,nodejs,express,graphql&theme=light&perline=7" alt="Backend and APIs: .NET / ASP.NET, Node.js, Express, GraphQL" />
-  </picture>
-</p>
-
-<p align="center">
-  <b>Frontend</b><br />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=angular,react,nextjs,redux,html,css,sass,tailwind,bootstrap&theme=dark&perline=7" />
-    <img src="https://skillicons.dev/icons?i=angular,react,nextjs,redux,html,css,sass,tailwind,bootstrap&theme=light&perline=7" alt="Frontend: Angular, React, Next.js, Redux, HTML5, CSS3, Sass, Tailwind CSS, Bootstrap" />
-  </picture>
-</p>
-
-<p align="center">
-  <b>Mobile</b><br />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter,androidstudio&theme=dark&perline=7" />
-    <img src="https://skillicons.dev/icons?i=flutter,androidstudio&theme=light&perline=7" alt="Mobile: Flutter, Android" />
-  </picture>
-</p>
-
-<p align="center">
-  <b>Databases</b><br />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql,mongodb,postgres,firebase&theme=dark&perline=7" />
-    <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,firebase&theme=light&perline=7" alt="Databases: MySQL, MongoDB, PostgreSQL, Firebase" />
-  </picture>
-  <br /><sub>+ Microsoft SQL Server</sub>
-</p>
-
-<p align="center">
-  <b>Cloud &amp; DevOps</b><br />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws,azure,gcp,docker,kubernetes,jenkins,nginx,linux&theme=dark&perline=7" />
-    <img src="https://skillicons.dev/icons?i=aws,azure,gcp,docker,kubernetes,jenkins,nginx,linux&theme=light&perline=7" alt="Cloud and DevOps: AWS, Azure, Google Cloud, Docker, Kubernetes, Jenkins, Nginx, Linux" />
-  </picture>
-</p>
-
-<p align="center">
-  <b>Tooling</b><br />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,postman,figma&theme=dark&perline=7" />
-    <img src="https://skillicons.dev/icons?i=git,github,postman,figma&theme=light&perline=7" alt="Tooling: Git, GitHub, Postman, Figma" />
-  </picture>
-  <br /><sub>+ Jira</sub>
-</p>
-
-</details>
+- Developed application modules and **command-line EXEs** using Node.js, ASP.NET, TypeScript and C#.
+- Collaborated with other developers and with third-party providers on **payment-gateway integrations**.
 
 <p align="right"><sub><a href="#top">Back to top &uarr;</a></sub></p>
 
 ## Featured work
 
 ### Professional projects
-<sub>Professional and client work. The source code is private, so there are no public repositories to link.</sub>
 
-<b>TxNeo APIs</b><br />
-<sub><code>C#</code> <code>.NET Framework</code> <code>Git</code></sub>
+<sub>The source code of these projects is private, so there are no public links.</sub>
 
-A specialised project providing a tailored RESTful API solution for the flagship product, Teexma. The application serves as a dedicated interface offering customised functionality.
+**TxNeo APIs**<br />
+A tailored RESTful API for the company's flagship product.<br />
+<sub><code>C#</code> <code>.NET Framework</code> <code>Git</code> &nbsp;·&nbsp; Team of 5</sub>
 
-<sub><b>Team</b> · 3 API developers · 1 server manager · project manager</sub>
+**Spin Cab**<br />
+A fintech car-rental platform that connects customers and drivers, with transparent communication between drivers, agents and the organisation.<br />
+<sub><code>Android</code> <code>Java</code> <code>Socket.IO</code> <code>Git</code> &nbsp;·&nbsp; Team of 9</sub>
 
-<b>Spin Cab</b><br />
-<sub><code>Android</code> <code>Java</code> <code>Socket.IO</code> <code>Git</code></sub>
+**Holiday Management Application**<br />
+Manages employees' holidays, each with a valid reason, with LDAP and Google sign-in.<br />
+<sub><code>C#</code> <code>.NET Framework</code> <code>Angular</code> <code>TypeScript</code> <code>LDAP</code> <code>Google Auth</code> &nbsp;·&nbsp; Team of 6</sub>
 
-A customised fintech car-rental platform connecting customers to drivers easily, with transparent communication between drivers, agents and the organisation.
+**UML Web Application**<br />
+Creates class diagrams with attributes and links that represent business logic, drawn with GoJS.<br />
+<sub><code>C#</code> <code>.NET Framework</code> <code>Angular</code> <code>TypeScript</code> <code>GoJS</code> <code>LDAP</code> &nbsp;·&nbsp; Team of 6</sub>
 
-<sub><b>Team</b> · 3 API developers · 1 server manager · 4 frontend developers · project manager</sub>
+**Cococherri**<br />
+A dynamic cake e-commerce site, with a catalogue that runs from classics to customisable creations.<br />
+<sub><code>Angular</code> <code>Node.js</code> <code>TypeScript</code> <code>MySQL</code> &nbsp;·&nbsp; Team of 4</sub>
 
-<b>Holiday Management Application</b><br />
-<sub><code>C#</code> <code>.NET Framework</code> <code>LDAP</code> <code>Google Auth</code> <code>Angular</code> <code>TypeScript</code> <code>Git</code></sub>
+### Public repositories
 
-An application developed to manage the holidays of every employee in the organisation, each with a valid reason.
+**[task-follow-up](https://github.com/ahad27/task-follow-up)** &nbsp;<sub>· 2026 · newest public repository</sub><br />
+A team task and daily follow-up platform. It covers sign-in with role-based guards, a task board with task details, daily stand-up reviews, help escalation, team capacity, reports, and separate admin, executive and employee views. Built with standalone Angular components, NgRx store/effects/entity, and Firestore security rules and indexes.<br />
+<sub><code>Angular 22</code> <code>NgRx</code> <code>Angular Material</code> <code>Firebase</code> <code>Firestore</code> <code>ECharts</code> <code>Vitest</code></sub>
 
-<sub><b>Team</b> · 2 API developers · 1 server manager · 2 frontend developers · project manager</sub>
+**[CovidStatus](https://github.com/ahad27/CovidStatus)**<br />
+A Covid-19 dashboard showing worldwide statistics with charts. It is server-rendered with Express and Handlebars, stores data in MongoDB through Mongoose, and uses JWT and bcrypt for authentication.<br />
+<sub><code>Node.js</code> <code>Express</code> <code>Handlebars</code> <code>MongoDB</code> <code>Tailwind CSS</code> <code>Chart.js</code> <code>JWT</code></sub>
 
-<b>Cococherri</b><br />
-<sub><code>Angular</code> <code>Node.js</code> <code>TypeScript</code> <code>MySQL</code> <code>Git</code></sub>
+**[TravelWebPage](https://github.com/ahad27/TravelWebPage)**<br />
+"World Tour", a responsive travel-destination site with 15 curated destinations, real-time search, category filters, detail modals, and keyboard and ARIA accessibility.<br />
+<sub><code>HTML5</code> <code>CSS3</code> <code>JavaScript</code> <code>Bootstrap 5</code></sub>
 
-A dynamic e-commerce website that redefines the cake-buying experience, with a rich catalogue from classics to customisable creations.
+**[BlogOfCovidCrisis](https://github.com/ahad27/BlogOfCovidCrisis)**<br />
+A responsive single-page blog on the Covid-19 crisis in India, with articles grouped by healthcare, economy and education.<br />
+<sub><code>HTML5</code> <code>Tailwind CSS</code> <code>JavaScript</code></sub>
 
-<sub><b>Team</b> · 2 frontend developers · 1 server manager · 1 project manager</sub>
-
-<b>UML Web Application</b><br />
-<sub><code>C#</code> <code>.NET Framework</code> <code>LDAP</code> <code>GoJS</code> <code>Angular</code> <code>TypeScript</code> <code>Git</code></sub>
-
-An application developed to create class diagrams with attributes and links, representing complex business logic for the organisation.
-
-<sub><b>Team</b> · 2 API developers · 1 server manager · 2 frontend developers · project manager</sub>
-
-### Open source and side projects
-
-<p align="center">
-  <a href="https://github.com/ahad27/task-follow-up">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=ahad27&repo=task-follow-up&hide_border=true&bg_color=00000000&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9" />
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=ahad27&repo=task-follow-up&hide_border=true&bg_color=00000000&title_color=8A2BE2&icon_color=8A2BE2&text_color=57606A" alt="task-follow-up repository: Angular and TypeScript follow-up platform" />
-    </picture>
-  </a>
-  <a href="https://github.com/ahad27/TravelWebPage">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=ahad27&repo=TravelWebPage&hide_border=true&bg_color=00000000&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9" />
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=ahad27&repo=TravelWebPage&hide_border=true&bg_color=00000000&title_color=8A2BE2&icon_color=8A2BE2&text_color=57606A" alt="TravelWebPage repository: travel agency web page in JavaScript" />
-    </picture>
-  </a>
-  <a href="https://github.com/ahad27/CovidStatus">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=ahad27&repo=CovidStatus&hide_border=true&bg_color=00000000&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9" />
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=ahad27&repo=CovidStatus&hide_border=true&bg_color=00000000&title_color=8A2BE2&icon_color=8A2BE2&text_color=57606A" alt="CovidStatus repository: Covid-19 world status in JavaScript" />
-    </picture>
-  </a>
-  <a href="https://github.com/ahad27/DigitalClock">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=ahad27&repo=DigitalClock&hide_border=true&bg_color=00000000&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9" />
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=ahad27&repo=DigitalClock&hide_border=true&bg_color=00000000&title_color=8A2BE2&icon_color=8A2BE2&text_color=57606A" alt="DigitalClock repository: responsive digital clock in JavaScript" />
-    </picture>
-  </a>
-</p>
+**[GmitFinder_backend](https://github.com/ahad27/GmitFinder_backend)**<br />
+The Express REST back end for GmitFinder, a talent-search platform. It has Mongoose models for academics, achievements, contacts, projects, skills, tests and an HR wishlist, with JWT-based login.<br />
+<sub><code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>JWT</code></sub>
 
 <details>
-<summary><b>More public repositories</b></summary>
+<summary><b>Small front-end builds</b> <sub>(2021 · 4 repositories)</sub></summary>
 <br />
 
 | Repository | What it is |
 | :-- | :-- |
-| [BlogOfCovidCrisis](https://github.com/ahad27/BlogOfCovidCrisis) | HTML blog about the Covid-19 crisis |
-| [TipCalculator](https://github.com/ahad27/TipCalculator) | Tip calculator |
-| [SimpleRestaurant](https://github.com/ahad27/SimpleRestaurant) | Simple restaurant web page |
+| [SimpleCalculator](https://github.com/ahad27/SimpleCalculator) | Calculator web app in HTML, CSS and JavaScript |
+| [DigitalClock](https://github.com/ahad27/DigitalClock) | Responsive digital clock in JavaScript |
+| [TipCalculator](https://github.com/ahad27/TipCalculator) | Tip-percentage calculator |
+| [SimpleRestaurant](https://github.com/ahad27/SimpleRestaurant) | Landing page for "Khao Piyo Restaurant" |
 
 </details>
 
@@ -294,67 +139,119 @@ An application developed to create class diagrams with attributes and links, rep
 
 <p align="right"><sub><a href="#top">Back to top &uarr;</a></sub></p>
 
-## GitHub analytics
+## Tech stack
 
-<p align="center">
+### Core stack
+
+<sub>My main stack.</sub>
+
+<p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ahad27&show_icons=true&hide=stars,commits,contribs&hide_border=true&bg_color=00000000&title_color=A78BFA&icon_color=A78BFA&ring_color=A78BFA&text_color=C9D1D9" />
-    <img src="https://github-readme-stats.vercel.app/api?username=ahad27&show_icons=true&hide=stars,commits,contribs&hide_border=true&bg_color=00000000&title_color=8A2BE2&icon_color=8A2BE2&ring_color=8A2BE2&text_color=57606A" alt="GitHub stats for ahad27: pull requests, issues and overall rank" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ahad27&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&title_color=A78BFA&text_color=C9D1D9" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahad27&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&title_color=8A2BE2&text_color=57606A" alt="Most used languages across ahad27's public repositories" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs,dotnet,angular,ts,nodejs,express,mysql,mongodb,firebase,git&theme=dark&perline=10" />
+    <img src="https://skillicons.dev/icons?i=cs,dotnet,angular,ts,nodejs,express,mysql,mongodb,firebase,git&theme=light&perline=10" alt="Core stack: C#, .NET, Angular, TypeScript, Node.js, Express, MySQL, MongoDB, Firebase, Git" />
   </picture>
   <br />
+  <sub>C# · ASP.NET / .NET · Angular · TypeScript · Node.js · Express · Microsoft SQL Server · MySQL · MongoDB · Firebase · Git</sub>
+</p>
+
+### Cloud and DevOps
+
+<sub>Covered by my 12/2025 course certifications.</sub>
+
+<p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ahad27&theme=github_dark" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ahad27&theme=github" width="400" alt="Repositories per language" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws,docker,kubernetes&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes&theme=light" alt="Cloud and DevOps: AWS, Docker, Kubernetes" />
+  </picture>
+  <br />
+  <sub>AWS (EC2, S3, IAM) · Docker · Kubernetes · CI/CD pipelines · Infrastructure as Code</sub>
+</p>
+
+### Libraries and integrations
+
+<sub>From my projects.</sub>
+
+<p>
+  <code>NgRx</code> <code>Angular Material</code> <code>ECharts</code> <code>Chart.js</code> <code>Handlebars</code> <code>Mongoose</code> <code>Socket.IO</code> <code>GoJS</code> <code>LDAP</code> <code>Google Auth</code> <code>JWT</code> <code>Payment gateways</code> <code>Vitest</code>
+</p>
+
+<details>
+<summary><b>Also worked with</b></summary>
+<br />
+
+<p>
+  <b>Languages</b><br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,html,css,java,python,php,dart&theme=dark&perline=7" />
+    <img src="https://skillicons.dev/icons?i=js,html,css,java,python,php,dart&theme=light&perline=7" alt="Languages: JavaScript, HTML5, CSS3, Java, Python, PHP, Dart" />
   </picture>
 </p>
 
-### Contribution snake
-
-<p align="center">
+<p>
+  <b>Front end</b><br />
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ahad27/ahad27/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ahad27/ahad27/output/github-snake.svg" />
-    <img src="https://raw.githubusercontent.com/ahad27/ahad27/output/github-snake.svg" width="100%" alt="Snake animation eating ahad27's GitHub contribution graph" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,redux,sass,tailwind,bootstrap&theme=dark&perline=7" />
+    <img src="https://skillicons.dev/icons?i=react,nextjs,redux,sass,tailwind,bootstrap&theme=light&perline=7" alt="Front end: React, Next.js, Redux, Sass, Tailwind CSS, Bootstrap" />
   </picture>
 </p>
 
+<p>
+  <b>Mobile, APIs and data</b><br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=androidstudio,flutter,graphql,postgres&theme=dark&perline=7" />
+    <img src="https://skillicons.dev/icons?i=androidstudio,flutter,graphql,postgres&theme=light&perline=7" alt="Mobile, APIs and data: Android, Flutter, GraphQL, PostgreSQL" />
+  </picture>
+  <br /><sub>+ Ionic</sub>
+</p>
+
+<p>
+  <b>Infrastructure and tooling</b><br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=azure,gcp,jenkins,nginx,linux,github,postman,figma&theme=dark&perline=8" />
+    <img src="https://skillicons.dev/icons?i=azure,gcp,jenkins,nginx,linux,github,postman,figma&theme=light&perline=8" alt="Infrastructure and tooling: Azure, Google Cloud, Jenkins, Nginx, Linux, GitHub, Postman, Figma" />
+  </picture>
+  <br /><sub>+ Jira</sub>
+</p>
+
+</details>
+
 <p align="right"><sub><a href="#top">Back to top &uarr;</a></sub></p>
 
-## Education
+## Education and certifications
 
-| Qualification | Field | Year |
-| :-- | :-- | :-: |
-| **Bachelor of Technology** | Computer Science and Engineering | `2018 - 2022` |
-| **Higher Secondary** | - | `2018` |
-| **Secondary** | - | `2015` |
+### Certifications
 
-<sub>The B.Tech built a solid foundation in algorithms, data structures and software development.</sub>
+- **DevOps Course Certification** · Intellipaat · 12/2025<br />
+  <sub>Docker, Kubernetes, CI/CD pipelines,<br />Infrastructure as Code</sub>
+- **AWS Certification Course** · Intellipaat · 12/2025<br />
+  <sub>EC2, S3, IAM, cloud security</sub>
 
-<p align="right"><sub><a href="#top">Back to top &uarr;</a></sub></p>
+### Education
+
+- **B.Tech, Computer Science and Engineering** · 2018 – 2022<br />
+  <sub>Higher Secondary 2018 · Secondary 2015</sub>
+
+## How I work
+
+1. **Solve the hard problem first.** I track down complex bugs and resolve them in minimum time.
+2. **Write code the next person can own.** Maintainable, well-documented code that solves a real problem beats clever code.
+3. **Deliver as a team.** I work closely with cross-functional teams, have led development teams, explain technical ideas clearly, and pick up new technologies quickly when a project calls for them.
 
 ## Get in touch
 
-I'm always happy to talk about **C#, ASP.NET, Node.js, Angular or TypeScript**, and I'm open to collaborating on **open-source projects**. The quickest way to reach me is LinkedIn, and you can see more of my work on my portfolio.
-
 <p align="center">
-  <a href="https://codewithahad.in"><img src="https://img.shields.io/badge/Portfolio-codewithahad.in-8A2BE2?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio website: codewithahad.in" /></a>
-  <a href="https://linkedin.com/in/abdul-ahad99"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiByeD0iMyIgZmlsbD0id2hpdGUiLz48dGV4dCB4PSIxMiIgeT0iMTguNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjE2IiBmaWxsPSIjMEE2NkMyIj5pbjwvdGV4dD48L3N2Zz4%3D" alt="Connect on LinkedIn" /></a>
-  <a href="https://x.com/AbdulAh79712323"><img src="https://img.shields.io/badge/X-Follow-000000?style=flat-square&logo=x&logoColor=white" alt="Follow on X" /></a>
+  <b>Hiring for .NET, Node.js or Angular work, or looking for a collaborator on an open-source project?</b><br />
+  LinkedIn is the quickest way to reach me, and my portfolio has more about my work.
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" />
-    <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light" alt="Random programming quote" />
-  </picture>
+  <a href="https://www.linkedin.com/in/abdul-ahad99/"><img src="https://img.shields.io/badge/LinkedIn-Message_me-0A66C2?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiByeD0iMyIgZmlsbD0id2hpdGUiLz48dGV4dCB4PSIxMiIgeT0iMTguNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjE2IiBmaWxsPSIjMEE2NkMyIj5pbjwvdGV4dD48L3N2Zz4%3D" alt="Message me on LinkedIn" /></a>
+  <a href="https://www.codewithahad.in/"><img src="https://img.shields.io/badge/Portfolio-codewithahad.in-8A2BE2?style=flat-square&logo=googlechrome&logoColor=white" alt="Visit my portfolio: codewithahad.in" /></a>
+  <a href="https://x.com/AbdulAh79712323"><img src="https://img.shields.io/badge/X-Follow-24292F?style=flat-square&logo=x&logoColor=white&labelColor=57606A" alt="Follow me on X" /></a>
 </p>
 
 <p align="center"><a href="#top"><kbd>&uarr; Back to top</kbd></a></p>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,100:8A2BE2&height=120&section=footer&text=Thanks%20for%20visiting&fontSize=24&fontColor=FFFFFF&fontAlignY=72" width="100%" alt="Thanks for visiting" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:C71585,100:8A2BE2&height=120&section=footer&text=Thanks%20for%20visiting&fontSize=24&fontColor=FFFFFF&fontAlignY=72" width="100%" alt="Thanks for visiting" />
 </div>
